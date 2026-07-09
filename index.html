@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logistics Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <h2>Logistics Dashboard</h2>
+    <ul>
+      <li>🚚 Shipments</li>
+      <li>🚛 Vehicles</li>
+      <li>📦 Deliveries</li>
+      <li>📈 Reports</li>
+    </ul>
+  </aside>
+
+  <main class="main-content">
+    <header>
+      <h1>Logistics Management</h1>
+      <button id="refresh">Refresh</button>
+    </header>
+
+    <section class="cards">
+      <div class="card">
+        <h3>Total Shipments</h3>
+        <p id="shipments-count">540</p>
+      </div>
+      <div class="card">
+        <h3>Vehicles</h3>
+        <p id="vehicles-count">120</p>
+      </div>
+      <div class="card">
+        <h3>Deliveries Today</h3>
+        <p id="deliveries-count">85</p>
+      </div>
+    </section>
+
+    <section class="chart">
+      <canvas id="logisticsChart"></canvas>
+    </section>
+
+    <section class="table">
+      <h2>Recent Logistics Activity</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Shipment</th>
+            <th>Status</th>
+            <th>Vehicle</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2026-07-08</td>
+            <td>Order #1023</td>
+            <td>Delivered</td>
+            <td>Truck A12</td>
+          </tr>
+          <tr>
+            <td>2026-07-09</td>
+            <td>Order #1045</td>
+            <td>In Transit</td>
+            <td>Van B7</td>
+          </tr>
+          <tr>
+            <td>2026-07-09</td>
+            <td>Order #1050</td>
+            <td>Pending</td>
+            <td>Truck C3</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
